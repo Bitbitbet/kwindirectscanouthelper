@@ -13,7 +13,12 @@ const WhiteList = [
     },
     {
         caption: null,
-        resourceClass: /^com.mojang.minecraft/, // Intentional: No dollar sign at the end
+        resourceClass: /^com.mojang.minecraft/,
+        disabledSettings: ["scaling"]
+    },
+    {
+        caption: null,
+        resourceClass: /^RLCraft$/,
         disabledSettings: ["scaling"]
     },
     {
@@ -31,6 +36,11 @@ const WhiteList = [
     {
         caption: null,
         resourceClass : /^steam_app_\d+$/,
+        disabledSettings: ["scaling"]
+    },
+    {
+        caption: null,
+        resourceClass : /.exe$/,
         disabledSettings: ["scaling"]
     },
 ]
